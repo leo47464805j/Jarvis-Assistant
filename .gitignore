@@ -1,0 +1,23 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Secrets & local config
+.env
+*.key
+*.pem
+
+# Local databases & audio temp files
+*.db
+*.sqlite3
+*.wav
+*.mp3
+chroma_db/
+
+# IDE
+.vscode/
+.idea/
